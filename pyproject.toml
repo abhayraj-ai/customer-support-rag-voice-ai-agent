@@ -3,7 +3,7 @@ name = "customer-support-rag-voice-ai-agent"
 version = "0.1.0"
 description = "A RAG-based, voice-enabled AI agent for customer support."
 readme = "README.md"
-requires-python = "~3.12"
+requires-python = ">=3.12"
 dependencies = [
     "fastrtc[stt]>=0.0.19",
     "kokoro-onnx>=0.4.7",
