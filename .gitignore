@@ -29,3 +29,9 @@ docs/
 
 # Configuration
 config/env.yaml
+
+# Added by repository standards
+.env.local
+*.pyc
+node_modules/
+.venv/

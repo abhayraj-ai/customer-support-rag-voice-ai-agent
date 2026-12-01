@@ -1,5 +1,7 @@
 # Customer Support RAG Voice AI Agent
 
+[![CI](https://github.com/abhayraj-ai/customer-support-rag-voice-ai-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/abhayraj-ai/customer-support-rag-voice-ai-agent/actions/workflows/ci.yml) [![License](https://img.shields.io/badge/license-PolyForm_Noncommercial-orange.svg)](LICENSE)
+
 This project provides a voice-based customer support agent that uses local AI models and a Retrieval-Augmented Generation (RAG) architecture to answer queries based on a knowledge base of your documents. The agent is built using `fastrtc` for real-time communication and `langgraph` for creating a flexible, agentic workflow.
 
 It now uses a fast, local `sentence-transformers` model for creating embeddings, ensuring a quick and completely private indexing process. It also automatically re-indexes your knowledge base whenever you add or modify documents.
@@ -68,3 +70,11 @@ To add your own information for the agent to use, simply add your PDF files to t
 ### Behavior and Models
 
 You can change the agent's behavior, LLM model, and embedding model by editing the `config/config.yaml` file. For example, to use a different Ollama model, simply update the `agent.model_name` field.
+
+## Security
+
+Please report vulnerabilities privately as described in [SECURITY.md](SECURITY.md).
+
+## License
+
+PolyForm Noncommercial 1.0.0. See [LICENSE](LICENSE).
